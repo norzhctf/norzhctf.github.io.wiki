@@ -1,7 +1,5 @@
 # Règlement du Norzh CTF
 
-***
-
 **Article 1 : Participants**
 
 Le challenge est ouvert à tous, chaque équipe doit être constituée de strictement 4 personnes. La participation à ce CTF n’empêche pas la participation aux autres CTF organisés pendant le forum.
