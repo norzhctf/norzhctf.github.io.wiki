@@ -1,4 +1,6 @@
-Réglèment du Norzh CTF
+# Règlement du Norzh CTF
+
+***
 
 **Article 1 : Participants**
 
