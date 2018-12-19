@@ -20,7 +20,6 @@ Les participants au CTF doivent respecter quelques règles de bon sens qui garan
 * Partager/échanger des flags entre équipes mais aussi fournir des éléments révélant des indices avec d'autres équipes est tout aussi interdit;
 * Vous pouvez utiliser internet pour trouver des réponses à vos questions;
 * Nous vous encourageons très fortement à résoudre les différentes épreuves en étant créatifs et en utilisant toutes les ressources disponibles sur le net mais en évitant de demander de l'aide à des personnes extérieures.
-* Durant les épreuves nocturnes, il est strictement interdit de se déplacer dans le salon. Seul l’accès aux salles réservées au CTF nocturne est autorisé.
 			 			
 Les organisateurs se réservent le droit de disqualifier ou de pénaliser toute équipe ne respectant pas les principes évoqués ci-dessus. 
 
