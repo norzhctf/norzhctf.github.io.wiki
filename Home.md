@@ -2,7 +2,7 @@
 
 **Article 1 : Participants**
 
-Le challenge est ouvert à tous, chaque équipe doit être constituée de strictement 4 personnes. La participation à ce CTF n’empêche pas la participation aux autres CTF organisés pendant le forum.
+Le challenge est ouvert à toute personne majeure. Chaque équipe doit être constituée de strictement 4 personnes.
 
 **Article 2 : Comptage des points**
 
