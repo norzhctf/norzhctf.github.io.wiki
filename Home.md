@@ -6,8 +6,7 @@ Le challenge est ouvert à toute personne majeure. Chaque équipe doit être con
 
 **Article 2 : Comptage des points**
 
-Chaque équipe dispose d’une plate-forme des scores dans laquelle elle entre les flags des épreuves trouvées. Les points s’incrémenteront automatiquement et une projection des points de chaque équipe sera continuellement disponible sur un écran. Les flags à récupérer sont sous la forme ENSIBS{...}.
-Au commencement de l'épreuve, les équipes découvriront quelques contraintes. Le non-respect de ces contraintes pourra entraîner une perte de points.
+Chaque équipe dispose d’une plate-forme des scores dans laquelle elle entre les flags des épreuves trouvées. Les points s’incrémenteront automatiquement et une projection des points de chaque équipe sera continuellement disponible sur un écran. Au commencement de l'épreuve, les équipes découvriront un scénario et quelques contraintes pouvant entraîner une perte de points en cas de non-respect. Les flags à récupérer sont sous la forme ENSIBS{...}.
 			
 **Article 3 : Détermination du vainqueur**
 
