@@ -29,7 +29,7 @@ Les participants doivent apporter leur propre matériel : ordinateur et câble E
 
 **Article 6 : Droit à l’image**
 
-En m'inscrivant j'autorise l'E.N.S.I.B.S et ses partenaires à utiliser mon image et à fixer, reproduire et communiquer au public les photographies prises dans le cadre du Norzh CTF, les 22 et 23 janvier 2018 à Lille. Les photographies pourront être exploitées et utilisées directement par l'E.N.S.I.B.S et ses partenaires, sous toute forme et  tous  supports  connus  et  inconnus  à  ce  jour,  dans  le  monde  entier,  sans  limitation  de  durée, intégralement ou par extraits et notamment : presse, livre, exposition, publicité, projection publique.
+En m'inscrivant j'autorise l'E.N.S.I.B.S et ses partenaires à utiliser mon image et à fixer, reproduire et communiquer au public les photographies prises dans le cadre du Norzh CTF, les 29 et 30 janvier 2019 à Lille. Les photographies pourront être exploitées et utilisées directement par l'E.N.S.I.B.S et ses partenaires, sous toute forme et  tous  supports  connus  et  inconnus  à  ce  jour,  dans  le  monde  entier,  sans  limitation  de  durée, intégralement ou par extraits et notamment : presse, livre, exposition, publicité, projection publique.
 
 Le bénéficiaire de l’autorisation s’interdit expressément de procéder à une exploitation des photographies  susceptible  de  porter  atteinte  à  la  vie  privée  ou  à  la  réputation, et d’utiliser les photographies  de  la  présente,  dans  tout  support  à  caractère  pornographique,  raciste, xénophobe ou toute autre exploitation préjudiciable.
 
